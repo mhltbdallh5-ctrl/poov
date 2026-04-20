@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دكتورة اسنان | إتقان ورعاية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="hero">
+        <h1 class="main-word" id="word">إتقان</h1>
+        <p class="sub-text reveal" id="subText">
+            في عيادة الدكتورة، لا نصنع مجرد ابتسامة، بل نصيغ تفاصيل الجمال بكل <b>دقة</b>.
+        </p>
+        <a href="#services-target" class="cta-btn reveal" id="btn">استعرض الخدمات</a>
+    </section>
+<section class="services" id="services-target">
+    <h2 class="section-title">خدماتنا التخصصية</h2>
+    <div class="services-grid">
+        <div class="service-card" onclick="selectService('تجميل الأسنان', 15000)">
+            <div class="card-badge">الأكثر طلباً</div>
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=500" alt="تجميل">
+            <div class="card-content">
+                <h3>تجميل الأسنان</h3>
+                <p>ابتسامة هوليوود، فينير، وتبييض احترافي باستخدام الليزر.</p>
+                <span class="price-tag">15,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('زراعة الأسنان', 35000)">
+            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=80&w=500" alt="زراعة">
+            <div class="card-content">
+                <h3>زراعة الأسنان</h3>
+                <p>تعويض الأسنان المفقودة بأحدث التقنيات الألمانية وبدون ألم.</p>
+                <span class="price-tag">35,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('تقويم الأسنان', 50000)">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=500" alt="تقويم">
+            <div class="card-content">
+                <h3>تقويم الأسنان</h3>
+                <p>تقويم معدني وشفاف لتعديل اصطفاف الأسنان للصغار والكبار.</p>
+                <span class="price-tag">50,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('جراحة الفم', 60000)">
+            <img src="https://images.unsplash.com/photo-1460672985063-6764ac8b9c74?q=80&w=500" alt="جراحة">
+            <div class="card-content">
+                <h3>جراحة الفم</h3>
+                <p>خلع ضرس العقل المطمور وعلاج أمراض اللثة المعقدة.</p>
+                <span class="price-tag">60,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('علاج الجذور والعصب', 60000)">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=500" alt="علاج عصب">
+            <div class="card-content">
+                <h3>علاج العصب</h3>
+                <p>تنظيف قنوات الجذور وحشو العصب باستخدام أحدث أجهزة الروتاري.</p>
+                <span class="price-tag">60,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('تركيبات الأسنان', 50000)">
+            <img src="https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?q=80&w=500" alt="تركيبات">
+            <div class="card-content">
+                <h3>تركيبات الزيركون</h3>
+                <p>تيجان وجسور ثابتة من مادة الزيركون والبورسلين عالية الجودة.</p>
+                <span class="price-tag">50,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('أسنان الأطفال', 45000)">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=500" alt="أطفال">
+            <div class="card-content">
+                <h3>طب أسنان الأطفال</h3>
+                <p>رعاية خاصة للأطفال تشمل الوقاية، الفلورايد، وحشوات الأطفال.</p>
+                <span class="price-tag">45,000 ج.س</span>
+            </div>
+        </div>
+
+        <div class="service-card" onclick="selectService('فحص دوري وتنظيف', 33000)">
+            <img src="https://images.unsplash.com/photo-1579445710183-f9a816f5da05?q=80&w=500" alt="تنظيف">
+            <div class="card-content">
+                <h3>تنظيف وتلميع</h3>
+                <p>إزالة الجير (Scaling) وتلميع الأسنان لحماية اللثة من الالتهابات.</p>
+                <span class="price-tag">33,000 ج.س</span>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="payment-section" class="payment-card" style="display: none;">
+        <div class="payment-box">
+            <div class="payment-header">تأكيد بيانات الحجز</div>
+            <p id="selected-service-name">الخدمة: </p>
+            
+            <div class="patient-form">
+                <div class="input-group">
+                    <label>اسم المريض الكامل</label>
+                    <input type="text" id="patient-name" placeholder="أدخل اسمك الثلاثي">
+                </div>
+                <div class="input-group">
+                    <label>رقم الهاتف (للتذكير عبر واتساب)</label>
+                    <input type="tel" id="patient-phone" placeholder="09xxxxxxx">
+                </div>
+            </div>
+
+            <div class="total-price">
+                <small>المبلغ المستحق:</small><br>
+                <span id="service-price">80000</span> ج.س
+            </div>
+
+            <div class="payment-methods">
+                <button class="pay-btn visa" onclick="processPayment()">تأكيد الحجز وإرسال التذكير</button>
+            </div>
+        </div>
+    </section>
+    <section id="payment-section" class="payment-card" style="display: none;">
+    <div class="payment-box">
+        <h2 style="color: #0984e3;">تأكيد موعد العيادة</h2>
+        <p id="selected-service-name" style="margin-bottom: 20px; font-weight: bold;"></p>
+        
+        <div class="patient-form">
+            <div class="input-group">
+                <label>الاسم الالمريض</label>
+                <input type="text" id="patient-name" placeholder="أدخل اسمك لغرض الحجز">
+            </div>
+            <div class="input-group">
+                <label>رقم الهاتف</label>
+                
+                <input type="tel" id="patient-phone" inputmode="numeric" placeholder="09xxxxxxx">
+            </div>
+
+            <div class="input-group">
+                <label>اختر الساعة المتاحة (مواعيد اليوم)</label>
+                <div class="time-slots" id="time-slots-container">
+                    <div class="slot" onclick="selectTime(this, '04:00 م')">04:00 م</div>
+                    <div class="slot" onclick="selectTime(this, '04:45 م')">04:45 م</div>
+                    <div class="slot" onclick="selectTime(this, '05:30 م')">05:30 م</div>
+                    <div class="slot" onclick="selectTime(this, '06:15 م')">06:15 م</div>
+                    <div class="slot" onclick="selectTime(this, '07:00 م')">07:00 م</div>
+                    <div class="slot" onclick="selectTime(this, '07:45 م')">07:45 م</div>
+                </div>
+                <input type="hidden" id="selected-time-value">
+            </div>
+        </div>
+
+        <div class="total-price">المبلغ: <span id="service-price">9000</span> ج.س</div>
+        <button class="pay-btn visa" onclick="processPayment()">تأكيد الحجز النهائي</button>
+    </div>
+</section>
+
+    <section id="booking" class="contact-section">
+        <div class="contact-container">
+            <h2>فرع الخرطوم - حي المطار</h2>
+            <p>للتواصل المباشر: <a href="tel:0992734018" style="color:#00cec9; text-decoration:none;">0992734018</a></p>
+            <div class="social-links">
+                <a href="https://wahatsapp.me/0992734018" target="_blank" class="social-btn">واتساب</a>
+            </div>
+        </div>
+    </section>
+    <section id="booking" class="contact-container">
+        <div class="contact-container">
+            <h2>فرع الخرطوم -حي المطار</h2>
+         <p>للتواصل المباشر: <a href="tel:0992734018" style="color:#00cec9; text-decoration:none;">0992734018</a></p>
+        <a href="https://instagram.me/0992734018" target="_blank" class="social-btn">انستغرام</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
